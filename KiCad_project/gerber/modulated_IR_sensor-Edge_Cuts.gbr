@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,9.0.5*%
+%TF.CreationDate,2025-11-11T21:57:59+01:00*%
+%TF.ProjectId,modulated_IR_sensor,6d6f6475-6c61-4746-9564-5f49525f7365,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 9.0.5) date 2025-11-11 21:57:59*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.100000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X100000000Y-35000000D02*
+X190000000Y-35000000D01*
+X190000000Y-63000000D01*
+X100000000Y-63000000D01*
+X100000000Y-35000000D01*
+M02*
