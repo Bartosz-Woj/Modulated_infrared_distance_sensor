@@ -2,51 +2,45 @@
 
 ## Project Description
 
-**Universal PCB** with STM32G431 with two 2 h-bridges and input/output connectors designed for usage as mobile robot mainboard. The PCB can be use as mainboard for mini sumo robot, balancing robot, linefollower and other similar projects.
+Modulated IR sensor which can be used for object detection from low distance (several centimeters). Module contains 4 sensors and 6 IR LED. It can be used in a sumo robot.
+
+The module uses an external clock to generate a square-wave signal through an IR LED. The peak detection circuit forwards the analog value either to the output (using specific jumpers) or to the comparator input. Additional LED can give information about current sensor status.s
 
 ## Main functionality
 
-- STM32G431
-- IR receiver
-- power lines: 3V3, 5V, 6V5 with step-down converters.
-- switch for enabling/disabling power lines
-- 2x i2C connector
-- 2x servo connector
-- 2x encoder connector
-- 2x H-bridge (3.6A each)
-- 2x 10pin IDC connector
-- 1x 16pin IDC connector (for IR distance sensor)
-- connector for IR sumo [robot start module](https://p1r.se/startmodule/)
+- 4x channels
+- possibility of usage as analog or digital sensor
+- signal LED
+- IDC connector
+- additional 4x comparator channels for other analog sensors (for example not modulated IR line detection sensor)
+
+## Requirements
+
+- input power line 5V (supply) and 3V3 (signal)
+- input clock line (tested with 1kHz square signal)
+
+## Recommended usage
+
+It is recommended to use the sensor with [mobile robot hardware platform](https://github.com/Bartosz-Woj/Mobile_robot_hardware_platform_STM32). The module can be connected via IDC wire or mounted board-on-board as on the photos.
 
 ## Photos
 
-- **PCB top side:**  
-  ![PCB top side](./photos/PCB_top.png)
-- **PCB bottom side:**  
-  ![PCB bottom side](./photos/PCB_bottom.png)
-
-- **Debuging mode:**  
-  ![Debuging mode in  STM32CubeIDE](./photos/stm32_ide_PWM_adjusting.png)
-
-- **Example connection with motors**  
-  ![Connection with motors](./photos/with_motors.jpg)
+- **Main module schematic:**  
+  ![PCB top side](./photos/main_schematic.png)
+- **Modulated circuit schematic:**  
+  ![PCB top side](./photos/main_schematic.png)
+- **PCB:**
+  - PCB ![PCB](./photos/PCB.png)
+  - PCB photo ![PCB photo](./photos/PCB_photo.jpg)
+  - PCB photo with 3d printed cover ![PCB photo with 3d printed cover](./photos/PCB_with_cover.jpg)
+- **Assembly:**  
+   ![PCB top side](./photos/sensor_on_robot_hardware_platform1.jpg)
 
 ---
 
-## Program uploading and debugging
-
-The ST-link can be connected to the J2 connector by IDC wire to [ST-Link Nucleo board programming shield] (https://github.com/Bartosz-Woj/ST_LINK-Nucleo-programming-shield) or to the connector J6 by goldpin wires.
-
-## Software
-
-In the folder /software there are example projects made in STM32CubeIDE which can be used for hardware testing and for initial configuration:
-
-- initial_configuration - project with initial configuration of CubeMX. In the main function there is code for testing PWM.
-
 ## Project status
 
-- electronic desing: finished
-- example usage design: on going
+Finished
 
 ## Author
 
