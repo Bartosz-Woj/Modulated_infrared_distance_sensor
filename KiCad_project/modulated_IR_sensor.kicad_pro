@@ -60,8 +60,24 @@
       ],
       "drc_exclusions": [
         [
-          "silk_overlap|128884590|57671554|6a4d23ca-bd17-481f-a827-c6230356e966|7ad083fd-ba57-46ef-8bdd-e71751f05ff7",
-          "frame"
+          "silk_overlap|135648000|54874000|bf2f0d93-e9de-4315-a30c-4e3e83ef2650|c95c5d91-0880-49ec-b5b2-3f541dd3ddb6",
+          ""
+        ],
+        [
+          "silk_overlap|135648000|54950000|69da60bd-c76b-4379-bc58-0876f2de548d|bf2f0d93-e9de-4315-a30c-4e3e83ef2650",
+          ""
+        ],
+        [
+          "silk_overlap|135717600|54734800|c95c5d91-0880-49ec-b5b2-3f541dd3ddb6|d6fb981e-0e67-4d4d-a805-66fdf479177d",
+          ""
+        ],
+        [
+          "silk_overlap|135740000|54690000|445a18cc-9da6-4ea5-a4c7-149cb1efb8c1|c95c5d91-0880-49ec-b5b2-3f541dd3ddb6",
+          ""
+        ],
+        [
+          "silk_overlap|136480000|54690000|445a18cc-9da6-4ea5-a4c7-149cb1efb8c1|a66d1ad6-fc0e-4081-a10b-66070c5c715f",
+          ""
         ],
         [
           "starved_thermal|121790000|52070000|91ba5941-a2b5-4798-82ed-d08a39d3c6e5|1508fcf9-e41a-4f70-bb8e-de032ad9e7a9|B.Cu",

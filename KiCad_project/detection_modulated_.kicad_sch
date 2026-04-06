@@ -3651,7 +3651,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "1k"
 			(at 172.72 100.3299 0)
 			(effects
 				(font
@@ -4694,7 +4694,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "1k"
 			(at 43.18 105.4099 0)
 			(effects
 				(font
@@ -4998,7 +4998,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "1k"
 			(at 43.18 148.5899 0)
 			(effects
 				(font
@@ -5713,7 +5713,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "1k"
 			(at 172.72 57.1499 0)
 			(effects
 				(font
