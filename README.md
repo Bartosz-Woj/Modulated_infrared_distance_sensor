@@ -28,7 +28,9 @@ It is recommended to use the sensor with [mobile robot hardware platform](https:
 - **Main module schematic:**  
   ![PCB top side](./photos/main_schematic.png)
 - **Modulated circuit schematic:**  
-  ![PCB top side](./photos/main_schematic.png)
+  ![PCB top side](./photos/modulated_IR_circuit.png)
+- **Comparator circuit schematic:**  
+  ![PCB top side](./photos/comparator_circuit.png)
 - **PCB:**
   - PCB ![PCB](./photos/PCB.png)
   - PCB photo ![PCB photo](./photos/PCB_photo.jpg)
