@@ -1,10 +1,10 @@
-# Mobile robot hardware platform
+# Modulated IR sensor
 
 ## Project Description
 
 Modulated IR sensor which can be used for object detection from low distance (several centimeters). Module contains 4 sensors and 6 IR LED. It can be used in a sumo robot.
 
-The module uses an external clock to generate a square-wave signal through an IR LED. The peak detection circuit forwards the analog value either to the output (using specific jumpers) or to the comparator input. Additional LED can give information about current sensor status.s
+The module uses an external clock to generate a square-wave (1kHz) signal through an IR LED. The peak detection circuit forwards the analog value either to the output (using specific jumpers) or to the comparator input. Additional LED can give information about current sensor status.
 
 ## Main functionality
 
